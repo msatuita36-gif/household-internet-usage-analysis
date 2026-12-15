@@ -1,0 +1,13 @@
+﻿question_no,question,answer_choices
+1,Are you 18 years old or older and able to answer for your household?,Yes; No
+2,Do members of your household currently access the internet?,Yes; No
+3,How many people live in your household?,Numeric response
+4,How many household members use the internet?,Numeric response
+5,What type of internet connection does your household mainly use?,Mobile data; Prepaid Wi-Fi; Fiber or broadband; Other; No access
+6,About how many hours per day is the internet used in your household?,Less than 1; 1–3; 4–6; 7–10; More than 10; No access
+7,What is the main purpose of internet use in your household?,Communication; Education; Work; Entertainment; Information; Other
+8,What other online activities are common in your household?,Social media; Video streaming; Online learning; Work; Gaming; Browsing; Other
+9,About how much does your household spend on internet per month?,"No expense; Below PHP 500; PHP 500–999; PHP 1,000–1,499; PHP 1,500 or more; Not sure"
+10,How reliable is your household's internet connection?,Very reliable; Somewhat reliable; Unreliable; Varies; No access
+11,What internet problem does your household experience most often?,Slow connection; Weak signal; Frequent interruption; High cost; None; Other
+12,How often does your household access the internet?,Several times daily; About once daily; Several days a week; Weekly; Rarely; Never
